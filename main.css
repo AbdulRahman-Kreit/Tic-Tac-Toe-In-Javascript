@@ -1,0 +1,54 @@
+/* Start Variables */
+:root {
+    --background-color: hsl(238, 55%, 45%);
+    --main-color: hsl(197, 78%, 49%);
+    --main-color-hover: hsl(197, 78%, 39%);
+    --secondary-color: hsl(121, 100%, 50%);
+}
+/* End Variables */
+/* Start Global Stlyles */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto";
+    background-color: var(--background-color);
+}
+/* End Global Stlyles */
+/* Start Game Styles */
+.game {
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+.game .title {
+    background-color: var(--main-color);
+    padding: 10px 0;
+    margin: 5px 0;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 2em;
+    width: 100%;
+}
+.game .title span {
+    color: var(--secondary-color);
+}
+.game .square {
+    width: 110px;
+    height: 110px;
+    background-color: var(--main-color);
+    float: left;
+    margin: 15px;
+    font-size: 90px;
+    text-align: center;
+    font-weight: bold;
+}
+.game .square:hover {
+    background-color: var(--main-color-hover);
+    cursor: pointer;
+}
+
+/* End Game Styles */
